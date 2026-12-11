@@ -1,0 +1,12 @@
+# 你自己的数据：账号设定、监控清单、帖子数据、合作台账、草稿和报告。
+# 第一次使用时从 templates/ 复制出来，永远不进 git。
+/config/
+/data/
+/deals/
+/drafts/
+/out/
+
+# 本机设置和系统文件
+.claude/settings.local.json
+.DS_Store
+*.swp
