@@ -22,6 +22,8 @@
 
 `config/` 不存在，或者 `config/account.md` 里的账号还是 `@your_handle`，说明还没设置：先提示用户运行 `/x-setup`。
 
+`.claude/skills/` 不存在或者不全（输入 `/x-` 看不到这些命令），多半是复制或移动文件夹时漏掉了隐藏目录：提示用户把原文件夹里的 `.claude/` 一起拷过来，或者重新 `git clone`。
+
 `templates/` 和 `reference/` 是随仓库发布的公共文件，除非用户明确要改模板，否则不要动。
 
 ## XActions 速查（5.0.0 实测）

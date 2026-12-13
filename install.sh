@@ -42,6 +42,20 @@ run() {
 
 cd "$(dirname "$0")"
 
+# 0. skill 是否齐全：复制或移动文件夹时，很容易漏掉 .claude/ 这个隐藏目录
+echo "==> 检查 skill"
+missing=""
+for s in x-setup x-morning x-publish x-researcher x-news-radar x-hook-lab x-reply-radar \
+         x-analytics-coach x-post-mortem x-sponsorship-hunter x-invoice-chaser; do
+  [ -f ".claude/skills/$s/SKILL.md" ] || missing="$missing $s"
+done
+if [ -n "$missing" ]; then
+  echo "    缺少这些 skill：${missing# }" >&2
+  echo "    多半是复制或移动文件夹时漏掉了隐藏目录 .claude/。把原文件夹里的 .claude/ 一起拷过来，或者重新 git clone。" >&2
+  exit 1
+fi
+echo "    11 个都在"
+
 # 1. 工作区文件：从 templates/ 补齐缺的，不覆盖已有的
 echo "==> 准备工作区文件"
 created=0
