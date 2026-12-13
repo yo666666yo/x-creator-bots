@@ -40,7 +40,7 @@
 
 需要：macOS 或 Linux、[Claude Code](https://claude.com/claude-code)、Node.js ≥ 22.19、一个 X 账号。
 
-1. **拿到代码**。这个文件夹之后会存放你的账号设定、数据和合作台账，建议点 GitHub 页面上的 **Use this template**，建一个**私有**仓库。也可以直接 clone：
+1. **拿到代码**。直接 clone 就行。这个文件夹之后会存放你的账号设定、数据和合作台账，这些私有文件已经被 `.gitignore` 排除，不会进 git：
 
    ```bash
    git clone https://github.com/yo666666yo/x-creator-bots.git

@@ -42,7 +42,7 @@ Plus three helpers:
 
 Requirements: macOS or Linux, [Claude Code](https://claude.com/claude-code), Node.js ≥ 22.19, an X account.
 
-1. **Get the code.** This folder will hold your account settings, data and deals, so prefer **Use this template** on GitHub to create a **private** copy. Or clone it:
+1. **Get the code.** Clone it. This folder will hold your account settings, data and deals; those private files are already in `.gitignore` and never get committed:
 
    ```bash
    git clone https://github.com/yo666666yo/x-creator-bots.git
