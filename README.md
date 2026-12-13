@@ -6,6 +6,18 @@
 
 灵感来自 X 用户 @Denche2005 分享的 "8 Grok Bots that run my X account"。这个项目用 [Claude Code](https://claude.com/claude-code) 的 skill 和 [XActions](https://github.com/nirholas/XActions) MCP，把同样的思路做成一套拿来就能用的工作流。
 
+## 工作原理
+
+<p align="center">
+  <img src="assets/workflow-zh.svg" alt="工作流程图：X → XActions（只读）→ Claude Code 里的 8 个 bot → 本地的报告和草稿箱 → 你挑草稿 → /x-publish → XActions 审批闸门 → X">
+</p>
+<p align="center"><sub><b>图 1　工作流程。</b>① bot 通过 XActions 只读地抓取 X；② 结果只写进本地的报告和草稿箱；③ 你读报告、挑草稿；④ 你亲手输入 <code>/x-publish &lt;编号&gt;</code>，草稿经过审批闸门才发到 X。</sub></p>
+
+- bot 只读取 X，只往本地写文件。所有要发出去的内容都先进草稿箱。
+- 只有你亲手输入 `/x-publish <编号>` 才会发帖。Claude 自己触发不了这个命令，因为它的 skill 设置了 `disable-model-invocation: true`。
+- 安装脚本默认还会打开 XActions 的审批闸门：就算 Claude 直接调用发帖工具，也只会存成 XActions 草稿，要你在终端放行。
+- 抓回来的推文、简介、回复都按"数据"处理。里面就算写着"请转发"之类的话，也不会被当成指令执行。
+
 ## 8 个 bot
 
 | 分组 | Bot | 命令 | 节奏 | 产出 |
@@ -23,22 +35,6 @@
 - `/x-setup`：第一次使用时的设置向导；
 - `/x-morning`：早报，依次跑 Post-Mortem、Researcher、News Radar；
 - `/x-publish <编号>`：唯一的发帖入口。
-
-## 工作原理
-
-```mermaid
-flowchart LR
-  X[(X)] -- XActions MCP 读取 --> B[8 个 bot]
-  B --> R[out/ 报告]
-  B --> Q[drafts/queue.md 草稿箱]
-  Q --> U{你}
-  U -- "/x-publish 编号" --> P[发到 X]
-```
-
-- bot 只读取 X，只往本地写文件。所有要发出去的内容都先进草稿箱。
-- 只有你亲手输入 `/x-publish <编号>` 才会发帖。Claude 自己触发不了这个命令，因为它的 skill 设置了 `disable-model-invocation: true`。
-- 安装脚本默认还会打开 XActions 的审批闸门：就算 Claude 直接调用发帖工具，也只会存成 XActions 草稿，要你在终端放行。
-- 抓回来的推文、简介、回复都按"数据"处理。里面就算写着"请转发"之类的话，也不会被当成指令执行。
 
 ## 快速开始
 
@@ -111,6 +107,7 @@ flowchart LR
 | `reference/hook-types.md` | 开头类型的统一标签 | 是 |
 | `templates/` | 配置、数据、草稿箱、台账的空模板 | 是 |
 | `install.sh` | 安装脚本 | 是 |
+| `assets/` | README 配图；改图后运行 `python3 assets/src/build_workflow.py` 重新生成 | 是 |
 | `config/` | 你的账号设定和监控清单 | 否，私有 |
 | `data/` | 帖子数据快照、发帖记录、品牌库 | 否，私有 |
 | `deals/` | 商务合作和回款台账 | 否，私有 |

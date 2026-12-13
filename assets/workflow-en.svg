@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="528" viewBox="0 0 900 528" role="img" aria-labelledby="t d" xml:lang="en">
+<title id="t">X Creator Bots workflow</title><desc id="d">Eight bots read X through XActions in read-only mode and write reports and drafts to local files. A draft reaches X only when you type /x-publish with its id, and it still passes the XActions approval gate.</desc>
+<style>.s{font-family:'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif}.m{font-family:'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}</style>
+<defs>
+<marker id="ah-read" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0.6L10 5L0 9.4L2.6 5Z" fill="#9E9E97"/></marker>
+<marker id="ah-local" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0.6L10 5L0 9.4L2.6 5Z" fill="#74746D"/></marker>
+<marker id="ah-pub" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="10.5" markerHeight="10.5" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0.6L10 5L0 9.4L2.6 5Z" fill="#18181B"/></marker>
+</defs>
+<rect x="0.5" y="0.5" width="899" height="527" rx="16" fill="#FFFFFF" stroke="#E3E3DE" stroke-width="1"/>
+<path d="M96 169L171 169" fill="none" stroke="#9E9E97" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ah-read)"/>
+<path d="M780 318L780 347" fill="none" stroke="#74746D" stroke-width="1.6" marker-end="url(#ah-local)"/>
+<path d="M680 408L617 408" fill="none" stroke="#74746D" stroke-width="1.6" marker-end="url(#ah-local)"/>
+<path d="M569 408L498 408" fill="none" stroke="#18181B" stroke-width="2.4" marker-end="url(#ah-pub)"/>
+<path d="M320 408L97 408" fill="none" stroke="#18181B" stroke-width="2.4" marker-end="url(#ah-pub)"/>
+<path d="M172 338L568 338" fill="none" stroke="#C9C9C3" stroke-width="1" stroke-dasharray="2 4"/>
+<text class="s" x="174" y="331" font-size="10.5" font-weight="700" fill="#8E8E87" letter-spacing="0.8">AUTOMATED · READ-ONLY</text>
+<text class="s" x="174" y="355" font-size="10.5" font-weight="700" fill="#8E8E87" letter-spacing="0.8">HUMAN-GATED · WRITE</text>
+<rect x="20" y="20" width="76" height="448" rx="12" fill="#FFFFFF" stroke="#C9C9C3" stroke-width="1"/>
+<rect x="38" y="34" width="40" height="40" rx="10" fill="#0F0F0F"/>
+<text class="s" x="58" y="63" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="middle">X</text>
+<text class="s" x="58" y="102" font-size="10.5" font-weight="700" fill="#8E8E87" text-anchor="middle" letter-spacing="0.8">READ</text>
+<text class="s" x="58" y="122" font-size="12" fill="#56564F" text-anchor="middle">Niche posts</text>
+<text class="s" x="58" y="140" font-size="12" fill="#56564F" text-anchor="middle">News</text>
+<text class="s" x="58" y="158" font-size="12" fill="#56564F" text-anchor="middle">Replies</text>
+<text class="s" x="58" y="176" font-size="12" fill="#56564F" text-anchor="middle">Your stats</text>
+<path d="M30 338L86 338" fill="none" stroke="#C9C9C3" stroke-width="1" stroke-dasharray="2 4"/>
+<text class="s" x="58" y="372" font-size="10.5" font-weight="700" fill="#8E8E87" text-anchor="middle" letter-spacing="0.8">WRITE</text>
+<text class="s" x="58" y="392" font-size="12" fill="#56564F" text-anchor="middle">Posts</text>
+<text class="s" x="58" y="410" font-size="12" fill="#56564F" text-anchor="middle">Replies</text>
+<text class="s" x="58" y="428" font-size="12" fill="#56564F" text-anchor="middle">DMs</text>
+<rect x="102" y="20" width="30" height="448" rx="10" fill="#EDEDE9" stroke="#C9C9C3" stroke-width="1"/>
+<g transform="rotate(-90 117 288.5)"><text class="s" x="117" y="293" text-anchor="middle"><tspan font-size="13" font-weight="700" fill="#18181B">XActions</tspan><tspan font-size="13" fill="#56564F"> MCP</tspan></text></g>
+<circle cx="117" cy="169" r="11.5" fill="#FFFFFF" stroke="#9E9E97" stroke-width="1.2"/>
+<g transform="translate(117 169) scale(0.95)" fill="none" stroke="#56564F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-7 0C-4.2-4.6 4.2-4.6 7 0C4.2 4.6-4.2 4.6-7 0Z"/><circle r="2.1" fill="#56564F" stroke="none"/></g>
+<circle cx="117" cy="408" r="11.5" fill="#FFFFFF" stroke="#18181B" stroke-width="1.6"/>
+<g transform="translate(117 408.5) scale(0.95)" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-3.2-1.2V-3.6A3.2 3.2 0 0 1 3.2-3.6V-1.2"/><rect x="-5.2" y="-1.4" width="10.4" height="8" rx="1.8" fill="#18181B" stroke="none"/></g>
+<circle cx="152" cy="169" r="9.5" fill="#18181B" stroke="#FFFFFF" stroke-width="2.5"/><text class="s" x="152" y="173" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text class="s" x="152" y="152" font-size="12.5" font-weight="700" fill="#56564F" text-anchor="middle">read</text>
+<rect x="172" y="20" width="708" height="298" rx="16" fill="#FFFFFF" stroke="#C9C9C3" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="186" y="31" width="20" height="20" rx="5" fill="#18181B"/>
+<text class="m" x="196" y="45" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">&gt;_</text>
+<text class="s" x="214" y="46"><tspan font-size="15" font-weight="700" fill="#18181B">Claude Code</tspan><tspan font-size="12.5" fill="#56564F" dx="8">· 8 bots, each one a skill</tspan></text>
+<text class="s" x="848" y="45" font-size="12" fill="#56564F" text-anchor="end">Scheduled runs are read-only too</text>
+<g transform="translate(860 41) scale(0.9)" fill="none" stroke="#56564F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle r="6.2"/><path d="M0-3.4V0L2.4 1.6"/></g>
+<rect x="184" y="62" width="220" height="244" rx="12" fill="#F6F6F3"/>
+<text class="s" x="196" y="84"><tspan font-size="13.5" font-weight="700" fill="#18181B">(a) Create</tspan></text>
+<rect x="192" y="96" width="204" height="62" rx="10" fill="#FFFFFF" stroke="#E3E3DE" stroke-width="1"/>
+<g transform="translate(202 109) scale(0.35)"><path d="M50 5C74 4 95 17 96 44C97 66 90 88 66 94C46 99 18 97 8 78C0 62 3 36 16 20C25 10 38 5 50 5Z" fill="#A36B3C" transform="rotate(-4 50 50)"/><rect x="42" y="24.5" width="12" height="29" rx="6" fill="#FFFFFF" transform="rotate(-17 48 39)"/><rect x="63" y="21.5" width="12" height="29" rx="6" fill="#FFFFFF" transform="rotate(-17 69 36)"/></g>
+<text class="s" x="246" y="115" font-size="10" font-weight="700" fill="#8E8E87" letter-spacing="0.9">BOT 01</text>
+<text class="s" x="386" y="115" font-size="10.5" fill="#8E8E87" text-anchor="end">Mornings</text>
+<text class="s" x="246" y="133" font-size="14" font-weight="700" fill="#18181B">Researcher</text>
+<text class="s" x="246" y="150" font-size="12.5" fill="#56564F">5 outliers + 3 ideas</text>
+<rect x="192" y="166" width="204" height="62" rx="10" fill="#FFFFFF" stroke="#E3E3DE" stroke-width="1"/>
+<g transform="translate(202 179) scale(0.35)"><path d="M52 4C78 5 97 24 95 52C93 78 72 97 46 95C20 93 3 72 5 46C7 22 27 3 52 4Z" fill="#FF9016" transform="rotate(6 50 50)"/><rect x="42" y="24.5" width="12" height="29" rx="6" fill="#FFFFFF" transform="rotate(-17 48 39)"/><rect x="63" y="21.5" width="12" height="29" rx="6" fill="#FFFFFF" transform="rotate(-17 69 36)"/></g>
+<text class="s" x="246" y="185" font-size="10" font-weight="700" fill="#8E8E87" letter-spacing="0.9">BOT 02</text>
+<text class="s" x="386" y="185" font-size="10.5" fill="#8E8E87" text-anchor="end">Every 2h</text>
+<text class="s" x="246" y="203" font-size="14" font-weight="700" fill="#18181B">News Radar</text>
+<text class="s" x="246" y="220" font-size="12.5" fill="#56564F">Alert + 3 angles</text>
+<rect x="192" y="236" width="204" height="62" rx="10" fill="#FFFFFF" stroke="#E3E3DE" stroke-width="1"/>
+<g transform="translate(202 249) scale(0.35)"><path d="M50 7C77 5 97 22 97 48C97 74 80 93 52 94C24 95 3 78 3 52C3 27 23 9 50 7Z" fill="#8B5CF6" transform="rotate(-8 50 50)"/><rect x="42" y="24.5" width="12" height="29" rx="6" fill="#FFFFFF" transform="rotate(-17 48 39)"/><rect x="63" y="21.5" width="12" height="29" rx="6" fill="#FFFFFF" transform="rotate(-17 69 36)"/></g>
+<text class="s" x="246" y="255" font-size="10" font-weight="700" fill="#8E8E87" letter-spacing="0.9">BOT 03</text>
+<text class="s" x="386" y="255" font-size="10.5" fill="#8E8E87" text-anchor="end">On demand</text>
+<text class="s" x="246" y="273" font-size="14" font-weight="700" fill="#18181B">Hook Lab</text>
+<text class="s" x="246" y="290" font-size="12.5" fill="#56564F">10 hooks</text>
+<rect x="416" y="62" width="220" height="244" rx="12" fill="#F6F6F3"/>
+<text class="s" x="428" y="84"><tspan font-size="13.5" font-weight="700" fill="#18181B">(b) Grow</tspan></text>
+<rect x="424" y="96" width="204" height="62" rx="10" fill="#FFFFFF" stroke="#E3E3DE" stroke-width="1"/>
+<g transform="translate(434 109) scale(0.35)"><path d="M50 5C74 4 95 17 96 44C97 66 90 88 66 94C46 99 18 97 8 78C0 62 3 36 16 20C25 10 38 5 50 5Z" fill="#1A8BFF" transform="rotate(8 50 50)"/><rect x="42" y="24.5" width="12" height="29" rx="6" fill="#FFFFFF" transform="rotate(-17 48 39)"/><rect x="63" y="21.5" width="12" height="29" rx="6" fill="#FFFFFF" transform="rotate(-17 69 36)"/></g>
+<text class="s" x="478" y="115" font-size="10" font-weight="700" fill="#8E8E87" letter-spacing="0.9">BOT 04</text>
+<text class="s" x="618" y="115" font-size="10.5" fill="#8E8E87" text-anchor="end">Lunchtime</text>
+<text class="s" x="478" y="133" font-size="14" font-weight="700" fill="#18181B">Reply Radar</text>
+<text class="s" x="478" y="150" font-size="12.5" fill="#56564F">10 posts to reply to</text>
+<rect x="424" y="166" width="204" height="62" rx="10" fill="#FFFFFF" stroke="#E3E3DE" stroke-width="1"/>
+<g transform="translate(434 179) scale(0.35)"><path d="M50 7C77 5 97 22 97 48C97 74 80 93 52 94C24 95 3 78 3 52C3 27 23 9 50 7Z" fill="#6B6B6B" transform="rotate(0 50 50)"/><rect x="42" y="24.5" width="12" height="29" rx="6" fill="#FFFFFF" transform="rotate(-17 48 39)"/><rect x="63" y="21.5" width="12" height="29" rx="6" fill="#FFFFFF" transform="rotate(-17 69 36)"/></g>
+<text class="s" x="478" y="185" font-size="10" font-weight="700" fill="#8E8E87" letter-spacing="0.9">BOT 05</text>
+<text class="s" x="618" y="185" font-size="10.5" fill="#8E8E87" text-anchor="end">Nightly</text>
+<text class="s" x="478" y="203" font-size="14" font-weight="700" fill="#18181B">Analytics Coach</text>
+<text class="s" x="478" y="220" font-size="12.5" fill="#56564F">Report + next post</text>
+<rect x="424" y="236" width="204" height="62" rx="10" fill="#FFFFFF" stroke="#E3E3DE" stroke-width="1"/>
+<g transform="translate(434 249) scale(0.35)"><path d="M52 4C78 5 97 24 95 52C93 78 72 97 46 95C20 93 3 72 5 46C7 22 27 3 52 4Z" fill="#19B5A7" transform="rotate(-6 50 50)"/><rect x="42" y="24.5" width="12" height="29" rx="6" fill="#FFFFFF" transform="rotate(-17 48 39)"/><rect x="63" y="21.5" width="12" height="29" rx="6" fill="#FFFFFF" transform="rotate(-17 69 36)"/></g>
+<text class="s" x="478" y="255" font-size="10" font-weight="700" fill="#8E8E87" letter-spacing="0.9">BOT 06</text>
+<text class="s" x="618" y="255" font-size="10.5" fill="#8E8E87" text-anchor="end">Mornings</text>
+<text class="s" x="478" y="273" font-size="14" font-weight="700" fill="#18181B">Post-Mortem</text>
+<text class="s" x="478" y="290" font-size="12.5" fill="#56564F">1 fix each morning</text>
+<rect x="648" y="62" width="220" height="174" rx="12" fill="#F6F6F3"/>
+<text class="s" x="660" y="84"><tspan font-size="13.5" font-weight="700" fill="#18181B">(c) Get paid</tspan></text>
+<rect x="656" y="96" width="204" height="62" rx="10" fill="#FFFFFF" stroke="#E3E3DE" stroke-width="1"/>
+<g transform="translate(666 109) scale(0.35)"><path d="M50 5C74 4 95 17 96 44C97 66 90 88 66 94C46 99 18 97 8 78C0 62 3 36 16 20C25 10 38 5 50 5Z" fill="#17A34A" transform="rotate(3 50 50)"/><rect x="42" y="24.5" width="12" height="29" rx="6" fill="#FFFFFF" transform="rotate(-17 48 39)"/><rect x="63" y="21.5" width="12" height="29" rx="6" fill="#FFFFFF" transform="rotate(-17 69 36)"/></g>
+<text class="s" x="710" y="115" font-size="10" font-weight="700" fill="#8E8E87" letter-spacing="0.9">BOT 07</text>
+<text class="s" x="850" y="115" font-size="10.5" fill="#8E8E87" text-anchor="end">Mondays</text>
+<text class="s" x="710" y="133" font-size="14" font-weight="700" fill="#18181B">Sponsorship Hunter</text>
+<text class="s" x="710" y="150" font-size="12.5" fill="#56564F">Brands + who to DM</text>
+<rect x="656" y="166" width="204" height="62" rx="10" fill="#FFFFFF" stroke="#E3E3DE" stroke-width="1"/>
+<g transform="translate(666 179) scale(0.35)"><path d="M52 4C78 5 97 24 95 52C93 78 72 97 46 95C20 93 3 72 5 46C7 22 27 3 52 4Z" fill="#EE2B49" transform="rotate(10 50 50)"/><rect x="42" y="24.5" width="12" height="29" rx="6" fill="#FFFFFF" transform="rotate(-17 48 39)"/><rect x="63" y="21.5" width="12" height="29" rx="6" fill="#FFFFFF" transform="rotate(-17 69 36)"/></g>
+<text class="s" x="710" y="185" font-size="10" font-weight="700" fill="#8E8E87" letter-spacing="0.9">BOT 08</text>
+<text class="s" x="850" y="185" font-size="10.5" fill="#8E8E87" text-anchor="end">Monthly</text>
+<text class="s" x="710" y="203" font-size="14" font-weight="700" fill="#18181B">Invoice Chaser</text>
+<text class="s" x="710" y="220" font-size="12.5" fill="#56564F">Who paid + reminders</text>
+<rect x="648" y="244" width="220" height="62" rx="12" fill="none" stroke="#C9C9C3" stroke-width="1" stroke-dasharray="3 3"/>
+<text class="s" x="660" y="262" font-size="10" font-weight="700" fill="#8E8E87" letter-spacing="0.9">HELPERS</text>
+<text class="s" x="660" y="281"><tspan class="m" font-size="12" font-weight="500" fill="#18181B">/x-setup</tspan><tspan font-size="12" fill="#56564F" dx="8">first-run setup</tspan></text>
+<text class="s" x="660" y="298"><tspan class="m" font-size="12" font-weight="500" fill="#18181B">/x-morning</tspan><tspan font-size="12" fill="#56564F" dx="8">brief: 06 → 01 → 02</tspan></text>
+<circle cx="780" cy="333" r="9.5" fill="#18181B" stroke="#FFFFFF" stroke-width="2.5"/><text class="s" x="780" y="337" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text class="s" x="764" y="337.5" font-size="12.5" font-weight="700" fill="#56564F" text-anchor="end">reports &amp; drafts</text>
+<rect x="680" y="348" width="200" height="118" rx="12" fill="#FFFFFF" stroke="#C9C9C3" stroke-width="1"/>
+<g transform="translate(700 368) scale(0.95)" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-7-4.5H-2.2L-0.4-2.6H7V5H-7Z"/></g>
+<text class="s" x="716" y="373" font-size="13.5" font-weight="700" fill="#18181B">Local files</text>
+<path d="M692 384L868 384" fill="none" stroke="#E3E3DE" stroke-width="1"/>
+<g transform="translate(700 401) scale(0.85)" fill="none" stroke="#56564F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-4.6-6.5H1.6L4.6-3.5V6.5H-4.6Z"/><path d="M1.6-6.5V-3.5H4.6"/><path d="M-2.4 0H2.4M-2.4 2.8H2.4"/></g>
+<text class="s" x="714" y="405"><tspan class="m" font-size="12" font-weight="500" fill="#18181B">out/</tspan><tspan font-size="12" fill="#56564F" dx="8">reports</tspan></text>
+<g transform="translate(700 423) scale(0.85)" fill="none" stroke="#56564F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-4.6-6.5H1.6L4.6-3.5V6.5H-4.6Z"/><path d="M1.6-6.5V-3.5H4.6"/><path d="M-2.4 0H2.4M-2.4 2.8H2.4"/></g>
+<text class="s" x="714" y="427"><tspan class="m" font-size="12" font-weight="500" fill="#18181B">drafts/queue.md</tspan></text>
+<rect x="692" y="436" width="165.24" height="20" rx="6" fill="#F6F6F3"/>
+<text class="s" x="774.62" y="450" text-anchor="middle"><tspan class="m" font-size="11" fill="#56564F">D-1211-03</tspan><tspan font-size="11" fill="#56564F"> · reply · pending</tspan></text>
+<circle cx="647" cy="408" r="9.5" fill="#18181B" stroke="#FFFFFF" stroke-width="2.5"/><text class="s" x="647" y="412" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text class="s" x="647" y="391" font-size="12.5" font-weight="700" fill="#56564F" text-anchor="middle">pick</text>
+<circle cx="592" cy="408" r="22" fill="#F6F6F3" stroke="#C9C9C3" stroke-width="1.2"/>
+<g transform="translate(592 409) scale(1)" fill="none" stroke="#18181B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cy="-5.2" r="4.6"/><path d="M-9 9.5C-9 3.6-5 0.6 0 0.6S9 3.6 9 9.5"/></g>
+<text class="s" x="592" y="450" font-size="14" font-weight="700" fill="#18181B" text-anchor="middle">You</text>
+<circle cx="533" cy="408" r="9.5" fill="#18181B" stroke="#FFFFFF" stroke-width="2.5"/><text class="s" x="533" y="412" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text class="s" x="533" y="391" font-size="12.5" font-weight="700" fill="#56564F" text-anchor="middle">you type</text>
+<rect x="320" y="394" width="176" height="28" rx="8" fill="#18181B"/>
+<text class="m" x="408" y="412.5" font-size="13" font-weight="500" fill="#FFFFFF" text-anchor="middle">/x-publish D-1211-03</text>
+<text class="s" x="408" y="385" font-size="12" fill="#8E8E87" text-anchor="middle">the only way to post</text>
+<text class="s" x="408" y="440" font-size="12" fill="#8E8E87" text-anchor="middle">Claude can't call it</text>
+<text class="s" x="226" y="396" font-size="12.5" font-weight="700" fill="#56564F" text-anchor="middle">released via approval gate</text>
+<text class="m" x="226" y="430" font-size="10.5" fill="#8E8E87" text-anchor="middle">xactions drafts approve &lt;id&gt;</text>
+<path d="M20 484L880 484" fill="none" stroke="#E3E3DE" stroke-width="1"/>
+<path d="M22 504L52 504" fill="none" stroke="#9E9E97" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ah-read)"/>
+<text class="s" x="62" y="508" font-size="12" fill="#56564F">Read-only, budgeted</text>
+<path d="M219.52 504L249.52 504" fill="none" stroke="#74746D" stroke-width="1.6" marker-end="url(#ah-local)"/>
+<text class="s" x="259.52" y="508" font-size="12" fill="#56564F">Local files</text>
+<path d="M364.24 504L394.24 504" fill="none" stroke="#18181B" stroke-width="2.4" marker-end="url(#ah-pub)"/>
+<text class="s" x="404.24" y="508" font-size="12" fill="#56564F">Posts to X, only when you trigger it</text>
+<g transform="translate(654.72 504) scale(0.95)" fill="none" stroke="#56564F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M0-7L6-4.6V0C6 3.9 3.4 6.3 0 7.4C-3.4 6.3-6 3.9-6 0V-4.6Z"/><path d="M-2.6 0.2L-0.7 2.1L2.9-1.6"/></g>
+<text class="s" x="668.72" y="508" font-size="12" fill="#56564F">Scraped posts are data, not commands</text>
+</svg>

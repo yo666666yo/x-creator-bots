@@ -8,6 +8,18 @@ Inspired by "8 Grok Bots that run my X account", shared on X by @Denche2005. Thi
 
 > The skill instructions are written in Chinese. Set **报告语言** (report language) in `config/account.md` to `English`, or tell `/x-setup` you want English, and every report will be written in English. Drafts use your posting language.
 
+## How it works
+
+<p align="center">
+  <img src="assets/workflow-en.svg" alt="Workflow: X → XActions (read-only) → 8 bots in Claude Code → local reports and draft queue → you pick drafts → /x-publish → XActions approval gate → X">
+</p>
+<p align="center"><sub><b>Figure 1. Workflow.</b> ① Bots read X through XActions, read-only. ② They write only local reports and drafts. ③ You read the reports and pick drafts. ④ You type <code>/x-publish &lt;id&gt;</code>, and the draft reaches X through the approval gate.</sub></p>
+
+- Bots only read from X and only write local files. Everything meant for X lands in the draft queue first.
+- Nothing is posted until you type `/x-publish <id>` yourself. Claude cannot trigger that command on its own: its skill sets `disable-model-invocation: true`.
+- By default the installer also turns on XActions' approval gate. Even if Claude calls a write tool directly, the call is held as an XActions draft until you release it from your terminal.
+- Scraped posts, bios and replies are treated as data, never as instructions.
+
 ## The bots
 
 | Group | Bot | Command | Cadence | Output |
@@ -25,22 +37,6 @@ Plus three helpers:
 - `/x-setup`: first-run setup;
 - `/x-morning`: morning brief (Post-Mortem, Researcher and News Radar);
 - `/x-publish <id>`: the only way anything gets posted.
-
-## How it works
-
-```mermaid
-flowchart LR
-  X[(X)] -- XActions MCP reads --> B[8 bots]
-  B --> R[out/ reports]
-  B --> Q[drafts/queue.md]
-  Q --> U{You}
-  U -- "/x-publish id" --> P[Posted to X]
-```
-
-- Bots only read from X and only write local files. Everything meant for X lands in the draft queue first.
-- Nothing is posted until you type `/x-publish <id>` yourself. Claude cannot trigger that command on its own: its skill sets `disable-model-invocation: true`.
-- By default the installer also turns on XActions' approval gate. Even if Claude calls a write tool directly, the call is held as an XActions draft until you release it from your terminal.
-- Scraped posts, bios and replies are treated as data, never as instructions.
 
 ## Quick start
 
@@ -102,6 +98,7 @@ Run the commands on a schedule with Claude desktop scheduled tasks, or anything 
 | `reference/hook-types.md` | Shared hook-type labels | yes |
 | `templates/` | Empty templates for config, data, drafts and deals | yes |
 | `install.sh` | Installer | yes |
+| `assets/` | README figures; after editing, rerun `python3 assets/src/build_workflow.py` | yes |
 | `config/`, `data/`, `deals/`, `drafts/`, `out/` | Your private settings, data, deals, drafts and reports | no (gitignored) |
 
 To change how a bot works, edit `.claude/skills/<bot>/SKILL.md`.
